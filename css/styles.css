@@ -260,6 +260,36 @@ body {
   top: 6px;
 }
 
+
+/* ── PROOF LINE + OTHER WORK ── */
+.project-proof {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--ink);
+  line-height: 1.5;
+  margin-bottom: 0.5rem;
+}
+
+.other-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0;
+  margin-bottom: 3rem;
+}
+
+.other-item { padding: 1rem 10px; min-width: 0; }
+
+.other-item p {
+  font-size: 0.8125rem;
+  font-weight: 300;
+  color: var(--ink);
+  line-height: 1.6;
+}
+
+@media (max-width: 799px) {
+  .other-grid { grid-template-columns: 1fr; }
+}
+
 /* ── ABOUT ── */
 .about-intro {
   font-size: 1rem;
